@@ -1,0 +1,7 @@
+name = "antonio-youtube-fast"
+main = "src/worker.js"
+compatibility_date = "2026-12-24"
+# Sem KV de propósito: catálogo entra como var CATALOGO_JSON (gerado pelo sync)
+# para não encostar na cota KV compartilhada com o Canivete.
+[vars]
+CATALOGO_JSON = '{"canal":{"id":"yt-fast-teste","nome":"YouTube FAST (teste)"},"ancoraEpochSeg":1735689600,"itens":[]}'

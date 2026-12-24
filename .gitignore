@@ -1,0 +1,9 @@
+.env
+*.key
+public/assets/
+public/index.html
+public/player.html
+public/agora.json
+public/epg.xml
+public/canal.m3u
+public/legenda.vtt

@@ -1,0 +1,102 @@
+{
+  "canal": {
+    "id": "yt-fast-teste",
+    "nome": "Blender Open Movies",
+    "playlistId": "PLav47HAVZMjnTFVZL-aImCQIC0uLZtNCz"
+  },
+  "ancoraEpochSeg": 1735689600,
+  "fonte": "rss-sem-duracao",
+  "geradoEm": "2026-12-24T17:55:22.889Z",
+  "itens": [
+    {
+      "videoId": "39h7ZJbRcsw",
+      "titulo": "OVERGROWN - Blender Feature Film (Teaser)",
+      "duracaoSeg": null,
+      "capa": ""
+    },
+    {
+      "videoId": "l5OZu-IrXpw",
+      "titulo": "SINGULARITY - Painterly Space Adventure",
+      "duracaoSeg": null,
+      "capa": ""
+    },
+    {
+      "videoId": "nV_awXI9XJY",
+      "titulo": "Project Gold - Blender Stylized Rendering Showcase",
+      "duracaoSeg": null,
+      "capa": ""
+    },
+    {
+      "videoId": "u9lj-c29dxI",
+      "titulo": "WING IT! - Blender Open Movie",
+      "duracaoSeg": null,
+      "capa": ""
+    },
+    {
+      "videoId": "UXqq0ZvbOnk",
+      "titulo": "CHARGE - Blender Open Movie",
+      "duracaoSeg": null,
+      "capa": ""
+    },
+    {
+      "videoId": "_cMxraX_5RE",
+      "titulo": "Sprite Fright - Blender Open Movie",
+      "duracaoSeg": null,
+      "capa": ""
+    },
+    {
+      "videoId": "PVGeM40dABA",
+      "titulo": "Coffee Run - Blender Open Movie",
+      "duracaoSeg": null,
+      "capa": ""
+    },
+    {
+      "videoId": "WhWc3b3KhnY",
+      "titulo": "Spring - Blender Open Movie",
+      "duracaoSeg": null,
+      "capa": ""
+    },
+    {
+      "videoId": "apiu3pTIwuY",
+      "titulo": "The Daily Dweebs - 8K UHD Stereoscopic 3D",
+      "duracaoSeg": null,
+      "capa": ""
+    },
+    {
+      "videoId": "mN0zPOpADL4",
+      "titulo": "Agent 327: Operation Barbershop",
+      "duracaoSeg": null,
+      "capa": ""
+    },
+    {
+      "videoId": "SkVqJ1SGeL0",
+      "titulo": "Caminandes 3: Llamigos",
+      "duracaoSeg": null,
+      "capa": ""
+    },
+    {
+      "videoId": "lqiN98z6Dak",
+      "titulo": "Glass Half - Blender animated cartoon",
+      "duracaoSeg": null,
+      "capa": ""
+    },
+    {
+      "videoId": "Y-rmzh0PI3c",
+      "titulo": "Cosmos Laundromat - First Cycle. Official Blender Foundation release.",
+      "duracaoSeg": null,
+      "capa": ""
+    },
+    {
+      "videoId": "Z4C82eyhwgU",
+      "titulo": "&quot;Caminandes 2: Gran Dillama&quot; - Blender Animated Short",
+      "duracaoSeg": null,
+      "capa": ""
+    },
+    {
+      "videoId": "R6MlUcmOul8",
+      "titulo": "Tears of Steel - Blender VFX Open Movie",
+      "duracaoSeg": null,
+      "capa": ""
+    }
+  ]
+}

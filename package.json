@@ -1,0 +1,1 @@
+{"name":"antonio-youtube-fast-teste","private":true,"scripts":{"build":"node src/build-pages.mjs","sync":"node src/sync.mjs","test":"node --test"},"type":"module"}
