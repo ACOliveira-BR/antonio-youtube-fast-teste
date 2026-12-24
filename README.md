@@ -41,3 +41,5 @@ como aguardando durações) → `src/build-pages.mjs` gera player/index, catálo
 `agora.json`, `epg.xml`, `canal.m3u`, `legenda.vtt` → confere que o segredo
 não entrou no artefato → GitHub Pages. Vars opcionais: `PLAYLIST_ID`,
 `CANAL_NOME`, `LEGENDA_CC=1`.
+
+Pages habilitado (Source: GitHub Actions) em 2026-12-24; este commit re-dispara a publicação de teste.
