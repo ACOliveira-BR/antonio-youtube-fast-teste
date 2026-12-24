@@ -1,0 +1,53 @@
+name: youtube-fast-teste-pages
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Testes (grade e legendas)
+        run: node --test
+      - name: Sincronizar playlist (chave so como segredo do repo)
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          PLAYLIST_ID: ${{ vars.PLAYLIST_ID }}
+          CANAL_NOME: ${{ vars.CANAL_NOME }}
+          LEGENDA_CC: ${{ vars.LEGENDA_CC }}
+        run: node src/sync.mjs
+      - name: Gerar site (player, catalogo, EPG, M3U e legenda)
+        run: node src/build-pages.mjs
+      - name: Conferir que nenhum segredo entrou no artefato
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+        run: |
+          if [ -n "$YOUTUBE_API_KEY" ] && grep -R -F -q "$YOUTUBE_API_KEY" public; then
+            echo "segredo encontrado no artefato" >&2; exit 1
+          fi
+          ls -la public public/assets
+      - uses: actions/configure-pages@v5
+        with:
+          enablement: true
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: public
+      - name: Publicar no GitHub Pages
+        id: deploy
+        uses: actions/deploy-pages@v4
